@@ -1,4 +1,4 @@
-**Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan. **  
+**Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan.**  
 Vandaag hebben we een uitleg gekregen over de opdracht van deze week. We dienen met 3 personen van de squad een squadpage te maken. Allereerste hebben we geleerd hoe we gezamenlijk een code moeten schrijven in github. Vervolgens hebben we gewerkt met miro. Daarin hebben wij de afspraken en goals geschreven. Ook zijn we op internet naar inspiratie gaan surfen. Die hebben we in Miro gezet. Tot slot hebben we een begin gemaakt aan schetsen. 
 ![inspo](https://github.com/user-attachments/assets/21fd22ab-806d-4626-8774-1a3a75ed71f7)
 ![miro](https://github.com/user-attachments/assets/74da8249-127a-4d2b-8e2a-1ca3f44ea980)  
