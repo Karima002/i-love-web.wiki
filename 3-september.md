@@ -12,7 +12,7 @@ Schrijf 3 dingen die je geleerd hebt.
 - In mijn CSS code comments gezet bij enkele CSS selectors met uitleg
 [code](https://github.com/Karima002/visitekaartje-karima/blob/31823fb0b6043c7b95f92eb57c956db69e3f24a2/styles/style.css#L29-L49)
 
-\`\`\`css  
+```css  
   article {
   position: relative;
   display: flex;
@@ -27,4 +27,10 @@ Schrijf 3 dingen die je geleerd hebt.
   background: #d7d5cd;
   transition: 0.5s;
 }
-\`\`\`
+/*Met de background propertie heb ik een value (kleurcode) gegeven aan de achtergrond van mijn visitekaartje*/
+/*Position: relative beteken dat een element normaal op de pagina wordt geplaatst, maar dta je het daarna kunt verplaatsen ten opzichte van zijn normale postitie. Je kun het verschuiven met de eigenschappen: top, bottom, left en right.*/
+/*display: flex: dit zorgt ervoor dat een container een flexbox wordt. Dit betekent dat de items binnen die container automatisch flexibel zijn */
+/*Met border-radius maak ik mijn randen rond*/
+
+
+```
