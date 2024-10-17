@@ -1,4 +1,4 @@
-Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan. 
+**Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan.**  
 Vandaag heeft Sanne ons een uitleg gegeven over grid in CSS. Gris is een layout systeem waarmee lay-outs makkelijk gemaakt kunnen worden. Je krijgt als het ware kolommen en rijen in de website.
 
 Schrijf 3 dingen die je geleerd hebt.
