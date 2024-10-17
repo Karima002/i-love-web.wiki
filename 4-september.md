@@ -15,3 +15,4 @@ Voor een beginner (zoals ik) is het noodzakelijk dat deze een schets maakt alvor
 Checken, uitzoeken, lezen
 - Een aantal HTML en CSS elementen van het whiteboard uitzoeken via MDN
 
+![WhatsApp Image 2024-09-06 at 11 32 31](https://github.com/user-attachments/assets/57e3b007-3ba9-428c-adfa-15a78ff02e39)
