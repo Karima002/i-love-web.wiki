@@ -1,3 +1,5 @@
+Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
+
 ## Sprint 1
 
 |  | Week 1 |
