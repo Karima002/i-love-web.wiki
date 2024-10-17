@@ -4,8 +4,8 @@
 |----------|----------|
 | Maandag | Row 1, Col 2 |
 | Dinsdag | Row 2, Col 2 | 
-| Woensdag| Row 3, Col 2 |
-| Donderdag | Row 3, Col 2 |
+| Woensdag| https://github.com/Karima002/i-love-web/wiki/4-september |
+| Donderdag | https://github.com/Karima002/i-love-web/wiki/5-september |
 | Vrijdag | Row 3, Col 2 |
 
 |  | Week 2 |
