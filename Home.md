@@ -4,15 +4,15 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 
 |  | Week 1 |
 |----------|----------|
-| Maandag | https://github.com/Karima002/i-love-web/wiki/2-september|
-| Dinsdag | https://github.com/Karima002/i-love-web/wiki/3-september | 
-| Woensdag | https://github.com/Karima002/i-love-web/wiki/4-september |
-| Donderdag | https://github.com/Karima002/i-love-web/wiki/5-september |
+| Maandag | https://github.com/Karima002/i-love-web/wiki/2-september-2024|
+| Dinsdag | https://github.com/Karima002/i-love-web/wiki/3-september-2024 | 
+| Woensdag | https://github.com/Karima002/i-love-web/wiki/4-september-2024 |
+| Donderdag | https://github.com/Karima002/i-love-web/wiki/5-september-2024 |
 
 |  | Week 2 |
 |----------|----------|
-| Maandag | https://github.com/Karima002/i-love-web/wiki/9-september |
-| Dinsdag | https://github.com/Karima002/i-love-web/wiki/10-september | 
+| Maandag | https://github.com/Karima002/i-love-web/wiki/9-september-2024 |
+| Dinsdag | https://github.com/Karima002/i-love-web/wiki/10-september-2024 | 
 | Woensdag| https://github.com/Karima002/i-love-web/wiki/11-september-2024|
 | Donderdag | https://github.com/Karima002/i-love-web/wiki/12-september-2024 |
 | Vrijdag | https://github.com/Karima002/i-love-web/wiki/13-september-2024 |
@@ -21,7 +21,7 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 |----------|----------|
 | Maandag | https://github.com/Karima002/i-love-web/wiki/16-september-2024|
 | Dinsdag | https://github.com/Karima002/i-love-web/wiki/17-september-2024| 
-| Woensdag| https://github.com/Karima002/i-love-web/wiki/18-september|
+| Woensdag| https://github.com/Karima002/i-love-web/wiki/18-september-2024|
 | Donderdag | https://github.com/Karima002/i-love-web/wiki/19-september-2024|
 | Vrijdag | https://github.com/Karima002/i-love-web/wiki/20-september-2024|
 
