@@ -1,4 +1,4 @@
-Wat heb ik vandaag? 
+Wat heb ik vandaag?  
 Vandaag hebben we gespeeld met verschillende manieren in Javascript. We hebben bijvoorbeeldgeleerd dat je met document.querySelector verschillende selectors in HTML kan selecteren. Daarna kan je er andere dingen mee laten doen zoals het veranderen van de `<h1></h1>`. Ook heb ik geleerd wat een DOM (Document Object Model). Een DOM is een programmainterface die wordt gebruikt voor webpagina's. Het beschrijft de structuur van een HTML document en maakt het mogelijk om de inhoud en stijl van een website te veranderen door midden van Javascript.  
 Bron: https://developer.mozilla.org/en-US/docs/Web/HTML/Element
 
@@ -11,4 +11,4 @@ Alles dient verwezen te worden. Als ik een body in mijn HTML heb staan dan kan e
 Wat ga ik verder vandaag nog doen met javascript?  
 Een flip proberen te maken met javascript.
 
-Bewijslast issue [#2](https://github.com/karima002/i-love-web/issues/2)
+**Bewijslast issue** [#2](https://github.com/karima002/i-love-web/issues/2)
