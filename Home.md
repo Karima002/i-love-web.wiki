@@ -4,7 +4,7 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 
 |  | Week 1 |
 |----------|----------|
-| Maandag | Row 1, Col 2 |
+| Maandag | https://github.com/Karima002/i-love-web/wiki/2-september|
 | Dinsdag | Row 2, Col 2 | 
 | Woensdag| https://github.com/Karima002/i-love-web/wiki/4-september |
 | Donderdag | https://github.com/Karima002/i-love-web/wiki/5-september |
