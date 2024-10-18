@@ -4,5 +4,5 @@ Vandaag zijn we aan de slag gegaan met het bespreken van de deeltaak CSS in lay-
 
 
 Vervolgens zijn we aan de slag gegaan met het geven van feedback aan studenten. We hebben aan de volgende studenten feedback gegeven:
-iris: https://github.com/irisvw/the-client-website/issues/18
-clarice: https://github.com/Clarice-COD/the-client-website/issues/11
+* iris: https://github.com/irisvw/the-client-website/issues/18
+* clarice: https://github.com/Clarice-COD/the-client-website/issues/11
