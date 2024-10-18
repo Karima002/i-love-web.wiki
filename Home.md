@@ -53,7 +53,7 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 
 |  | Week 1 |
 |----------|----------|
-| Maandag | Row 1, Col 2 |
+| Maandag | https://github.com/Karima002/i-love-web/wiki/14-oktober-2024|
 | Dinsdag | Row 2, Col 2 | 
 | Woensdag| https://github.com/Karima002/i-love-web/wiki/16-Oktober-2024 |
 | Donderdag | https://github.com/Karima002/i-love-web/wiki/17-oktober-2024 |
