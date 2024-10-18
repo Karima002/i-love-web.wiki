@@ -15,3 +15,8 @@ Vervolgens hebben we een codereview gedaan in tweetallen:
 - Jules: https://github.com/julesbruins/all-human-accessible-website/issues/1
 - Amber: https://github.com/ambersr/all-human-accessible-website/issues/7
 - Viresh: https://github.com/vsheo/all-human-accessible-website/issues/5
+
+
+Ook hebben we voor vandaag een leuke we love web cursus gekregen van de creatieve Dion Pieters. 
+![WhatsApp Image 2024-10-18 at 21 07 30 (1)](https://github.com/user-attachments/assets/e4c6ca4c-766c-4f7d-b51d-252a2fcdd9a2)
+![weloveweb](https://github.com/user-attachments/assets/baddd580-f433-42c7-889f-83ff30d1e32b)
