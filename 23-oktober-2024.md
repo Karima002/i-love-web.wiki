@@ -8,4 +8,5 @@ Beschrijf 2 verbeteringen die je in je Readme hebt gemaakt sinds vorige keer
 - Uitleggen wat een WCAG test inhoudt en wat uit de lighthouse test is uitgekomen. 
 
 Schrijf 1 ding dat je anders gaat aanpakken tijdens de komende Sprint Review
-- Het voorbereiden van vragen zodat ik die kan stellen tijdens de sprint review
+- Het voorbereiden van vragen zodat ik die kan stellen tijdens de sprint review. 
+- Meeschrijven met de feedback die de opdrachtgever geeft
