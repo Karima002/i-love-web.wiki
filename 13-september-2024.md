@@ -10,4 +10,4 @@ Vandaag hebben we een We-love-web workshop gekregen van de creatieve Vasils van 
   
 [www.vasils.nl/clocks/pix-clock/](http://www.vasils.nl/clocks/pix-clock/) hier heeft Vasils van elke minuut een foto gekozen die de tijd aangeeft en ook elke foto een beschrijving gegeven.
   
-Hva: Jacoba: toegankelijk. Zorg ervoor dat je website ook toegankelijk zowel theoretisch als praktijkgericht. Mensen die blind moeten een website hebben waarvan de website moet worden voorgelezen.
+Hva: Jacoba: toegankelijk. Zorgt ervoor dat je website ook toegankelijk is zowel theoretisch als praktijkgericht. Mensen die blind moeten een website hebben waarvan de website moet worden voorgelezen.
