@@ -1,4 +1,4 @@
-Schrijf kort op wat je vandaag hebt gedaan
+Schrijf kort op wat je vandaag hebt gedaan  
 Voor vandaag hebben we allereerst een WCAG-test moeten voorbereiden. Dit hebben we gepresenteerd aan onze mentorgroep. Ook hebben we een workshop gekregen over User Experience van HTML. We kregen eerst opdrachten over de functionaliteiten van HTML.
 
 Benoem 3 dingen die je hebt geleerd
