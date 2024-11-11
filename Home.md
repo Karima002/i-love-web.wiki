@@ -122,5 +122,90 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 
 
 
+## Sprint 6
+
+|  | Week 1 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 2 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 3 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+
+## Sprint 7
+
+|  | Week 1 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 2 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 3 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+
+## Sprint 8
+
+|  | Week 1 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 2 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+|  | Week 3 |
+|----------|----------|
+| Maandag | Row 1, Col 2 |
+| Dinsdag | Row 2, Col 2 | 
+| Woensdag| Row 3, Col 2 |
+| Donderdag | Row 3, Col 2 |
+| Vrijdag | Row 3, Col 2 |
+
+
+
+
+
+
 
 
