@@ -41,3 +41,5 @@ Voor vandaag stond er een workshop variëren in Figma. Deze werd gegeven door We
 **Feedback**
 - Mooi gebruik gemaakt van andere lettertype
 - Mooie combinatie van kleuren
+
+Link naar de variaties in Figma: https://www.figma.com/proto/cIl81e6NvuI7OiXmNip18C/Workshop-FIgma-Karima?page-id=3401%3A11&node-id=3401-78&node-type=canvas&viewport=-656%2C400%2C0.16&t=qq4q7Lg9ye6bryFp-1&scaling=min-zoom&content-scaling=fixed
