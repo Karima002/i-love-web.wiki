@@ -20,18 +20,24 @@ Voor vandaag stond er een workshop variëren in Figma. Deze werd gegeven door We
 **Resultaat**  
 ![image](https://github.com/user-attachments/assets/2552eb58-0852-4c07-880e-b71fe77e97eb)
 
-## 1 template 3 variaties
-**Variatie 1**  
+## 1 Template 3 variaties
+### **Variatie 1**  
 ![image](https://github.com/user-attachments/assets/bf0fd261-b96c-4d67-a175-c4b7e9e48f32)
 
 **Feedback**
 1. Vermijd grijs in de tekst gradient
 2. Kies voor wit in plaatst van geel: Het eind van de gradient is opvallend terwijl het gele begin minder opvalt
 
-**Variatie 2**  
+### **Variatie 2**  
 ![image](https://github.com/user-attachments/assets/a8173744-4032-4e4d-a6e8-19161f233ae4)
 
 **Feedback**  
 1. Verminder de felheid van de blur
 2. Mooie foto's gekozen die in dezelfde kleurenschema zitten
 
+### **Variatie 3**  
+![image](https://github.com/user-attachments/assets/a4778e52-d1a2-44b1-bb7c-e02cb4437d74)  
+
+**Feedback**
+- Mooi gebruik gemaakt van andere lettertype
+- Mooie combinatie van kleuren
