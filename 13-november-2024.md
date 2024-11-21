@@ -5,8 +5,7 @@
 
 Opdracht: schrijf in de HTML een h2 element met een class uit de gezamenlijke stylesheet en een h2 element zonder class. Geef de `h2 `een kleur. Wordt de heading nu blauw? Of wordt de huisstijl uitgevoerd? Kan je bedenken waarom dit gebeurt?
 
-De `h2 `krijgt een midnightblue kleur. Deze is afkomstig van` specifity.css`. Dit gebeurt omdat eerst het gezamenlijke stylesheet wordt ingeladen en daarna de `specifity.css`. Omdat de `specifity.css` later wordt ingeladen krijgt het een blauwe kleur en volgt het niet de huisstijl van de ingeladen gezamenlijke stylesheet. 
-
+De `h2 `krijgt een midnightblue kleur. Deze is afkomstig van` specifity.css`. Dit gebeurt omdat eerst het gezamenlijke stylesheet wordt ingeladen en daarna de `specifity.css`. Omdat de `specifity.css` later wordt ingeladen krijgt het een blauwe kleur en volgt het niet de huisstijl van de ingeladen gezamenlijke stylesheet.  
 
 https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.html#L12-L15
 https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.css#L1-L5
