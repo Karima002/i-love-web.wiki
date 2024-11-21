@@ -7,6 +7,9 @@ Opdracht: schrijf in de HTML een h2 element met een class uit de gezamenlijke st
 
 De `h2 `krijgt een midnightblue kleur. Deze is afkomstig van` specifity.css`. Dit gebeurt omdat eerst het gezamenlijke stylesheet wordt ingeladen en daarna de `specifity.css`. Omdat de `specifity.css` later wordt ingeladen krijgt het een blauwe kleur en volgt het niet de huisstijl van de ingeladen gezamenlijke stylesheet. 
 
+
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.html#L12-L15
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.css#L1-L5
 ![image](https://github.com/user-attachments/assets/58f0c324-df99-4e32-bac9-873e73c20f85)
 
 Vraag: Een class wint van een element. Maar de type stylesheet wint weer van de class want de class staat in de bovenste stylesheet, toch? Vandaar dat de eerste `<h2>` een blauwe kleur krijgt en niet de huisstijl volgt.
@@ -17,6 +20,9 @@ Opdracht: schrijf in de HTML een `h2 `met een class uit de gezamenlijke styleshe
 
 Vraag: Waarom wordt de tweede class gevolgd?
 
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.html#L16-L18
+
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.css#L6-L10
 ![image](https://github.com/user-attachments/assets/86986947-482b-48b3-b8f8-4a59a495d5c5)
 
 
@@ -24,6 +30,9 @@ Vraag: Waarom wordt de tweede class gevolgd?
 Opdracht: Voeg nu aan specificity.css een class toe met dezelfde naam als al in de gezamenlijke stylesheet staat. Geef de class een andere kleur. 
 Welke kleur hebben de headings nu? Probeer te beschrijving waarom de heading die kleur heeft?
 
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.html#L19-L21
+
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/0f6bf9ff26751912127ab28b4fd517ff14cb7858/opdrachten/specificity.css#L11-L14
 ![image](https://github.com/user-attachments/assets/a7770f49-82ad-4679-9cf6-8af67c4bb89b)
 
 De heading krijgt de midnightblue kleur. De CSS volgt namelijk de code van boven naar beneden. 
@@ -33,6 +42,9 @@ Opdracht: geef de `<h2>` een class van de gezamenlijke stylesheet en geef het oo
 
 De heading krijgt de kleur van de id. Dit komt omdat een id wint van een class en een element.
 
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/22c047dfa9cfbcd21ed3bd13e9e6d08ef713b9a5/opdrachten/specificity.html#L22-L23
+
+https://github.com/Karima002/look-and-feel-corporate-identity-/blob/22c047dfa9cfbcd21ed3bd13e9e6d08ef713b9a5/opdrachten/specificity.css#L16-L19
 ![image](https://github.com/user-attachments/assets/3eb4c974-d2fc-4a87-8f4f-a57cff09f697)
 
 
