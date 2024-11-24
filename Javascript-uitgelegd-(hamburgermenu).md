@@ -26,4 +26,4 @@ function openMenu() {
 **Uitleg**
 * `const deNav = document.querySelector("nav");`Hiermee zoek je naar het eerste <nav>-element in het HTML-document en sla je het op in de variabele deNav.
 * `classList.add()`: Hiermee voeg je een CSS-class toe aan het `<nav>`-element.
-* 
+* De class "`toonMenu`" wordt toegevoegd aan de bestaande classes van het `<nav>`-element.
