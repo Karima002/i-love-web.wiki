@@ -17,13 +17,16 @@ Het resultaat is een verwijzing naar het HTML-element, die we opslaan in de vari
 * Zodra een gebruiker op de knop klikt, wordt de functie `openMenu()` uitgevoerd.
 
 ### Stap 3: Voeg in de functie een class toe aan de <nav>
+
+**Uitleg**
+* `const deNav = document.querySelector("nav");`Hiermee zoek je naar het eerste <nav>-element in het HTML-document en sla je het op in de variabele deNav.
+* `classList.add()`: Hiermee voeg je een CSS-class toe aan het `<nav>`-element.
+* De class "`toonMenu`" wordt toegevoegd aan de bestaande classes van het `<nav>`-element.
+
 ```javascript
 function openMenu() {
     const deNav = document.querySelector("nav");
     deNav.classList.add("toonMenu");
 }
 
-**Uitleg**
-* `const deNav = document.querySelector("nav");`Hiermee zoek je naar het eerste <nav>-element in het HTML-document en sla je het op in de variabele deNav.
-* `classList.add()`: Hiermee voeg je een CSS-class toe aan het `<nav>`-element.
-* De class "`toonMenu`" wordt toegevoegd aan de bestaande classes van het `<nav>`-element.
+
