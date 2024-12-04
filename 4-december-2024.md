@@ -25,3 +25,6 @@ Voer `.textContent = 'JS is nog steeds tof!'` uit.
 Tik `document.` in je Console, en scroll door de lijst met suggesties. Schrijf op het whiteboard uit die lijst een term waar je meer over wilt weten.  
 ![image](https://github.com/user-attachments/assets/fffb155e-049c-44aa-9a82-60e6e923f0ba)
 
+Selecteer via de Console, met behulp van document.querySelector(), het element waarop je jouw interactie wilt laten werken, en toggle een class op dat element, door de classList te gebruiken. Controleer of dat gelukt is via de Inspector.  
+![image](https://github.com/user-attachments/assets/768b13c3-24b5-4ae7-a8e5-8eb5caf7cdef)
+
