@@ -28,3 +28,6 @@ Tik `document.` in je Console, en scroll door de lijst met suggesties. Schrijf o
 Selecteer via de Console, met behulp van document.querySelector(), het element waarop je jouw interactie wilt laten werken, en toggle een class op dat element, door de classList te gebruiken. Controleer of dat gelukt is via de Inspector.  
 ![image](https://github.com/user-attachments/assets/768b13c3-24b5-4ae7-a8e5-8eb5caf7cdef)
 
+
+Voor de derde opdracht is het de bedoeling dat je al code hebt geschreven waarop je de interactie hebt uitgevoerd. Dit heb ik nog niet gedaan. Vandaar dat ik de derde opdracht niet heb kunnen voeren. Ik zal voor nu beginnen met het beginnen met schrijven nieuwe code.
+
