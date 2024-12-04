@@ -28,5 +28,4 @@ function openMenu() {
     const deNav = document.querySelector("nav");
     deNav.classList.add("toonMenu");
 }
-
-
+```
