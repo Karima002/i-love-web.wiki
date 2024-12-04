@@ -100,7 +100,7 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 |----------|----------|
 | Maandag | Row 1, Col 2 |
 | Dinsdag | Row 2, Col 2 | 
-| Woensdag| Row 3, Col 2 |
+| Woensdag| https://github.com/Karima002/i-love-web/wiki/4-december-2024|
 | Donderdag | Row 3, Col 2 |
 | Vrijdag | Row 3, Col 2 |
 
