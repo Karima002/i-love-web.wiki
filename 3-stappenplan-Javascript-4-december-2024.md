@@ -30,3 +30,10 @@ let doSomething = function() {
 * Hierdoor wordt de doSomething functie aangeroepen, zodra iemand op de button klikt. 
 
 ### STAP 3: FEEDBACK AAN GEBRUIKER
+
+In Stap 3 geef je feedback aan de gebruiker. Vaak doe je dit door iets te veranderen op de pagina, iets toe te voegen, iets te animeren, ergens heen te scrollen, iets te openen, een geluidje af te spelen, etc. In de meeste gevallen wil je de CSS van een bepaald HTML element veranderen, of een class aan- of uitzetten.
+
+```javascript
+document.body.classList.add('dark-mode'); // → <body class="dark-mode">
+document.querySelector('section').classList.remove('font-large'); // → <section class="about">
+```
