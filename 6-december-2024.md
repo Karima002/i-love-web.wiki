@@ -18,6 +18,11 @@ Basic operations
 - The * operator vermenigvuldigt the 2 numbers on its left and right
 - Finished second chapter Basic operations
 
+Basic functions
+- The function keyword is used to define a function. This allows you to group related code logic together to make a reusable task. More on that later on.
+- This is an important keyword. return is used to give the result of the function.
+
+
 
 
 
