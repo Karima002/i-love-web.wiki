@@ -14,6 +14,8 @@ Introduction
 
 Basic operations
 - The first time you define a variable, you have to define it with let, however, the next time you use that variable, you should NOT use let anymore; je gebruikt slechts de aangemaakte naam van de variabel
+- The + operator telt the 2 numbers on its left and right
+- The * operator vermenigvuldigt the 2 numbers on its left and right
 - Finished second chapter Basic operations
 
 
