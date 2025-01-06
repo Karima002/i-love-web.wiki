@@ -31,6 +31,6 @@ Wat zijn je goede voornemens voor dit jaar? Nieuwe technieken uitproberen? Op t
 Mijn voornemen is om opdrachten gelijk te maken zodra wij de opdracht krijgen. Af en toe stel ik het uit totdat ik een week laat liggen.
 
 
-FDND is een soort bedrijf, waar je van elkaar kan leren en elkaar kan helpen. Dé plek om de beste frontender te worden. Studenten gaan soms vroeg weg en op dinsdag en donderdag zijn er weinig mensen. Wat heb jij nodig om langer te blijven werken bij FDND?  
+**FDND is een soort bedrijf, waar je van elkaar kan leren en elkaar kan helpen. Dé plek om de beste frontender te worden. Studenten gaan soms vroeg weg en op dinsdag en donderdag zijn er weinig mensen. Wat heb jij nodig om langer te blijven werken bij FDND?  **
 Ik heb dan meer een gevoel nodig dat ik niet voor niks naar school kom. Stel dat de docent van tevoren aangeeft dat de stof die uitgelegd zal worden belangrijk is voor een project of dergelijk dan zal ik langer blijven of op de donderdag komen. Af en toe is het ook wel fijn om een dag vrij te hebben en vanuit huis te werken.
  
