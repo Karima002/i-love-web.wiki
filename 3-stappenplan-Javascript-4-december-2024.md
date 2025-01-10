@@ -1,6 +1,10 @@
 
 # Javascript drie stappenplan
 
+Bronnen:
+- https://css-tricks.com/videos/150-hey-designers-know-one-thing-javascript-recommend/
+- https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/programming-user-interaction.md#het-3-stappenplan-waarmee-je-bijna-alles-kan
+
 ### STAP 1: SELECTEREN ELEMENT
 ```javascript
 let showMoreButton = document.querySelector('.show-more');
