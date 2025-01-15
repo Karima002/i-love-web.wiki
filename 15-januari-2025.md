@@ -7,9 +7,9 @@ Beschrijf 3 nieuwe CSS properties die je nog niet kende.
 
 Beschrijf 2 animatie principes die je nog niet helemaal begrijpt.
 
-- Exaggeration
+- Exaggeration and
 Solid drawing
 
 Beschrijf 1 animatie principe dat je toe gaat voegen aan je eigen I Love Web website. (<- In de leesweek voor het assessment!)
 
--Ik zal slow in and out toevoegen aan mijn website
+- Ik zal slow in and out toevoegen aan mijn website
