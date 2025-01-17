@@ -34,4 +34,6 @@ When in doubt, more in AI
 - Eerste versie: niet handig want je het moest telkens naar elevenlabs om de tekst te sturen. De stem is ook best langzaam. 
 - Fetch all audio data en dan play all audio data > zo deed hij het eerst. Daarna kwam hij op het idee om per tekst te werken. 
 
-AI is just another data source. It's the UX that makes the difference
+AI is just another data source. It's the UX that makes the difference.
+
+
