@@ -1,3 +1,5 @@
+Op 9 december werkte ik aan de "Code/Design User Testing" voor mijn interactie. Ik gebruikte de user story die ik eerder had aangemaakt als basis om een testplan te schrijven. Vervolgens voerde ik de test uit met  drie gebruikers.  Na afloop deelde ik de resultaten en mijn bevindingen als een comment op het issue 'User Story'.
+
 # The rise of AI-powered voice interface
 
 Teckniek die al 7 jaar bestaat, het is een applicatie die helpt transciberen.
