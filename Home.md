@@ -118,9 +118,7 @@ Welkom in mijn i-love-web. Hieronder zie je een overzicht van alle sprints
 |  | Week 1 |
 |----------|----------|
 | Maandag | https://github.com/Karima002/i-love-web/wiki/6-januari-2025 |
-| Dinsdag | Row 2, Col 2 | 
-| Woensdag| Row 3, Col 2 |
-| Donderdag | Row 3, Col 2 |
+| Woensdag| https://github.com/Karima002/i-love-web/wiki/8-januari-2025|
 | Vrijdag | https://github.com/Karima002/i-love-web/wiki/10-januari-2025 |
 
 |  | Week 2 |
