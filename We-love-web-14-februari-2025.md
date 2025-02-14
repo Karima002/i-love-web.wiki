@@ -28,3 +28,32 @@ Complexiteit
 Polypane 0.0
 - in 2015 switchte hij van photoshop naar sketch. Je kon in 1 oogopslag alle ontwerpen zien op 1 scherm (hetgeen nu met diverse frames kan in Figma)
 
+
+Lanceren van polypane - 2018
+- Besloot weg te gaan bij vorige bedrijf
+
+Begin 2019
+- werkloos en vrij
+- hij heeft geprobeerd een jaar te niksen
+- hij heeft geprobeerd in dat jaar polypane 1.0 gelanceerd
+- hij probeerde veel feedback te krijgen
+
+Toegankelijkheid
+- pollypane heeft veel toegankelijkheid tool
+- controleren van toegankelijkheid: focus volgorde > info > outline
+
+- mooie JSON feature gebouwd 
+
+Technieken
+- basis van polypane is electron > zorgt ervoor dat je op mac, windows kan installeren
+- interface van polypane is geschreven in react
+- in 2025 zou hij niet meer voor react zou kiezen. Er vindt veel interne communicatie die bij elkaar gebracht moeten worden. Die matcht niet met de react manier > wijzing en daarna volgt de UI
+- veel javascript gebruikt omdat hij alle tools zelf heeft gebouwd
+
+
+Side projects
+- superposition.design > haalt alle kleuren, typografie naar voren en kan je weer gebruiken in CSS en figma met een plugin
+- fixa11y.com > berekent de dichtsbijzijnde kleur die wel volgende contrast geeft
+- polypane.cloud > test toegankelijkheid
+
+
