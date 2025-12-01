@@ -7,37 +7,14 @@ Bronnen:
 
 ### STAP 1: SELECTEREN ELEMENT
 ```javascript
-let openButton = document.querySelector('header > button--menu-open');
+let openButton = document.querySelector('header > .button-menu-open'); 
+let deNav = document.querySelector('nav');
 ```
 
 In JavaScript kun je het HTML element (of de class) selecteren met document.querySelector(). Het resultaat kun je in een variabele opslaan, die je net als bij CSS custom properties kunt noemen zoals je wilt (hier heb ik het showMoreButton genoemd). 
 
 ***
 
-
-### Volledige Javascript:
-```JS
-// stap 1: zoek de menu-button op en sla die op in een variabele
-let openButton = document.querySelector('header > button--menu-open'); //hiermee wordt de de button menu opgezocht. //In JavaScript wordt const gebruikt om een variabele te declareren die niet hernoemd of opnieuw toegewezen kan worden.
-let deNav = document.querySelector('nav');
-let sluitButton = document.querySelector('header > button--menu-sluit');  //sluitbutton in de navigatiebar wordt opgezocht
-
-// stap 2: laat de menu-button luisteren naar kliks en voer dan een functie uit
-openButton.addEventListener('click', openMenu); // Zo ga je een event (actie) toevoegen. We moeten nog wel zeggen wat de click gaat doen:
-
-
-// stap 3: voeg in de functie een class toe aan de nav
-function openMenu (){
-    deNav.classList.toggle('toonMenu');
-}
-
-sluitButton.addEventListener('click', sluitMenu);
-
-// stap 4 - in de functie verwijder de class van de nav
-function sluitMenu() {
-    deNav.classList.remove('toonMenu');
-}
-```
 
 
 ### STAP 2: EVENT EN FUNCTIE TOEVOEGEN
@@ -68,3 +45,27 @@ nav.toonMenu { /*aangemaakte class in javascript*/
     translate: 0% 0%; /*Menu komt in beeld*/
 }
 ```
+
+### Volledige Javascript:
+``` JS
+// stap 1: zoek de menu-button op en sla die op in een variabele
+let openButton = document.querySelector('header > button--menu-open'); //hiermee wordt de de button menu opgezocht. //In JavaScript wordt const gebruikt om een variabele te declareren die niet hernoemd of opnieuw toegewezen kan worden.
+let deNav = document.querySelector('nav');
+let sluitButton = document.querySelector('header > button--menu-sluit');  //sluitbutton in de navigatiebar wordt opgezocht
+
+// stap 2: laat de menu-button luisteren naar kliks en voer dan een functie uit
+openButton.addEventListener('click', openMenu); // Zo ga je een event (actie) toevoegen. We moeten nog wel zeggen wat de click gaat doen:
+
+
+// stap 3: voeg in de functie een class toe aan de nav
+function openMenu (){
+    deNav.classList.toggle('toonMenu');
+}
+
+sluitButton.addEventListener('click', sluitMenu);
+
+// stap 4 - in de functie verwijder de class van de nav
+function sluitMenu() {
+    deNav.classList.remove('toonMenu');
+}
+
