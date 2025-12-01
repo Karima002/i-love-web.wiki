@@ -7,7 +7,7 @@ Bronnen:
 
 ### STAP 1: SELECTEREN ELEMENT
 ```javascript
-let showMoreButton = document.querySelector('.show-more');
+let openButton = document.querySelector('header > button--menu-open');
 ```
 
 In JavaScript kun je het HTML element (of de class) selecteren met document.querySelector(). Het resultaat kun je in een variabele opslaan, die je net als bij CSS custom properties kunt noemen zoals je wilt (hier heb ik het showMoreButton genoemd). 
@@ -18,26 +18,27 @@ In JavaScript kun je het HTML element (of de class) selecteren met document.quer
 
 EVENT
 ```javascript
-showMoreButton.addEventListener('click', doSomething);
+openButton.addEventListener('click', openMenu);
 ```
 
 FUNCTIE
 ```javascript
-let doSomething = function() {
-    alert('Het werkt!');
+function openMenu (){
+    deNav.classList.toggle('toonMenu');
 }
 ```
 
 
 * `addEventlistener`: alle dingen die mensen doen op moment dat ze een site gebruiken: klik, rotate bijv. je luistert naar de event in een browser. Hiermee voeg je een event toe aan het element.
-* doSomething is een aangemaakte _functie_ (die je ook hier kunt noemen zoals je wilt). Met addEventListener hebben we die functie gekoppeld aan het click event. 
-* Hierdoor wordt de doSomething functie aangeroepen, zodra iemand op de button klikt. 
+* openMenu is een aangemaakte _functie_ (die je ook hier kunt noemen zoals je wilt). Met addEventListener hebben we die functie gekoppeld aan het click event. 
+* Hierdoor wordt de toonMenu class aangemaakt, zodra iemand op de button klikt. 
 
 ### STAP 3: FEEDBACK AAN GEBRUIKER
 
 In Stap 3 geef je feedback aan de gebruiker. Vaak doe je dit door iets te veranderen op de pagina, iets toe te voegen, iets te animeren, ergens heen te scrollen, iets te openen, een geluidje af te spelen, etc. In de meeste gevallen wil je de CSS van een bepaald HTML element veranderen, of een class aan- of uitzetten.
 
-```javascript
-document.body.classList.add('dark-mode'); // → <body class="dark-mode">
-document.querySelector('section').classList.remove('font-large'); // → <section class="about">
+```CSS
+nav.toonMenu { /*aangemaakte class in javascript*/
+    translate: 0% 0%; /*Menu komt in beeld*/
+}
 ```
