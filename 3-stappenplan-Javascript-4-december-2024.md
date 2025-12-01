@@ -13,8 +13,6 @@ let deNav = document.querySelector('nav');
 
 In JavaScript kun je het HTML element (of de class) selecteren met document.querySelector(). Het resultaat kun je in een variabele opslaan, die je net als bij CSS custom properties kunt noemen zoals je wilt (hier heb ik het showMoreButton genoemd). 
 
-***
-
 
 
 ### STAP 2: EVENT EN FUNCTIE TOEVOEGEN
@@ -45,6 +43,7 @@ nav.toonMenu { /*aangemaakte class in javascript*/
     translate: 0% 0%; /*Menu komt in beeld*/
 }
 ```
+***
 
 ### Volledige Javascript:
 ``` JS
