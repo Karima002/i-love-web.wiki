@@ -10,7 +10,7 @@ Bronnen:
 let showMoreButton = document.querySelector('.show-more');
 ```
 
-In JavaScript kun je dit element selecteren met document.querySelector(), gecombineerd met de class selector hierboven. Het resultaat kun je in een variabele opslaan, die je net als bij CSS custom properties kunt noemen zoals je wilt. Met het let keyword maak je een variabele aan: showMoreButton is de variable die je zelf hebt bedacht.
+In JavaScript kun je het HTML element (of de class) selecteren met document.querySelector(). Het resultaat kun je in een variabele opslaan, die je net als bij CSS custom properties kunt noemen zoals je wilt (hier heb ik het showMoreButton genoemd). 
 
 ***
 
